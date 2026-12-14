@@ -26,11 +26,14 @@ extra:
   generator: false
   site:
     client: CINFA
+hooks:
+  - hooks/italian_scope.py
 plugins:
   - search:
       lang:
         - es
         - en
+        - it
   - markdownextradata
   - i18n:
       reconfigure_material: true
@@ -50,3 +53,10 @@ plugins:
             Activación del servicio: Service activation
             Sincronización de categorías: Category synchronization
             Acceso a la web: Web access
+        - locale: it
+          name: Italiano
+          build: true
+          site_name: Medical Dispenser Online - Manuale utente
+          nav:
+            - Attivazione del servizio: '1_activacion.md'
+            - Servizio di notifiche WhatsApp: '3_notificaciones.md'
